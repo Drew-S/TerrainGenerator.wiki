@@ -15,10 +15,10 @@ The node has **1** input and **1** output port(s).
 
 ---
 
-![click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and drag a control point to adjust the curve.
+![click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and drag a control point to adjust the curve.
 
-![double click](icons/double_click.png) &nbsp;&nbsp;&nbsp;Double click on the curve will split the (sub)curve into two smaller curves that can be edited to add detail.
+![double click](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/double_click.png) &nbsp;&nbsp;&nbsp;Double click on the curve will split the (sub)curve into two smaller curves that can be edited to add detail.
 
-![ctrl click](icons/ctrl_click.png) &nbsp;&nbsp;&nbsp;Control clicking a control point will snap the control point to its matching end point. Creating a straight line.
+![ctrl click](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/ctrl_click.png) &nbsp;&nbsp;&nbsp;Control clicking a control point will snap the control point to its matching end point. Creating a straight line.
 
-![x](icons/x_click.png) &nbsp;&nbsp;&nbsp;Pressing x while hovering on a curve will delete the sub-curve. If only one curve remains it will not be deleted.
+![x](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/x_click.png) &nbsp;&nbsp;&nbsp;Pressing x while hovering on a curve will delete the sub-curve. If only one curve remains it will not be deleted.

@@ -15,12 +15,12 @@ The preview panel is made up of several information displays and widgets that ca
 
 ---
 
-![left mouse drag left/right](icons/left_drag_right.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging left/right anywhere in the preview panel will rotate the **camera** around the terrain (4).
+![left mouse drag left/right](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_drag_right.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging left/right anywhere in the preview panel will rotate the **camera** around the terrain (4).
 
-![left mouse drag up/down](icons/left_drag_up.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging up/down anywhere in the preview panel will rotate the **camera** over the terrain (3).
+![left mouse drag up/down](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_drag_up.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging up/down anywhere in the preview panel will rotate the **camera** over the terrain (3).
 
-![scroll wheel](icons/scroll.png) &nbsp;&nbsp;&nbsp;Scrolling the mouse wheel zooms the **camera** in and out (5).
+![scroll wheel](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/scroll.png) &nbsp;&nbsp;&nbsp;Scrolling the mouse wheel zooms the **camera** in and out (5).
 
-![shift left mouse drag left/right](icons/shift_left_mouse_right.png) &nbsp;&nbsp;&nbsp;Holding shift, left clicking, and dragging left/right anywhere in the preview panel will rotate the **sun** around the terrain (1).
+![shift left mouse drag left/right](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/shift_left_mouse_right.png) &nbsp;&nbsp;&nbsp;Holding shift, left clicking, and dragging left/right anywhere in the preview panel will rotate the **sun** around the terrain (1).
 
-![shift left mouse drag up/down](icons/shift_left_mouse_up.png) &nbsp;&nbsp;&nbsp;Holding shift, left clicking, and dragging up/down anywhere in the preview panel will rotate the **sun** over the terrain (2).
+![shift left mouse drag up/down](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/shift_left_mouse_up.png) &nbsp;&nbsp;&nbsp;Holding shift, left clicking, and dragging up/down anywhere in the preview panel will rotate the **sun** over the terrain (2).

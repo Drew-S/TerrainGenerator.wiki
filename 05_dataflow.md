@@ -6,11 +6,11 @@ The dataflow editor is where the work is done. This is where nodes are created, 
 
 ---
 
-![left mouse click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node moves it around.
+![left mouse click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node moves it around.
 
-![left mouse click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node connection port creates a connection, let go to cancel or to connect to another node.
+![left mouse click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node connection port creates a connection, let go to cancel or to connect to another node.
 
-![right mouse click](icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
+![right mouse click](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
 
 ![select menu](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/select.png)
 
@@ -24,11 +24,11 @@ The dataflow editor is where the work is done. This is where nodes are created, 
 
 ---
 
-![left mouse click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node moves it around.
+![left mouse click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node moves it around.
 
-![left mouse click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node connection port creates a connection, let go to cancel or to connect to another node.
+![left mouse click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left click and dragging on a node connection port creates a connection, let go to cancel or to connect to another node.
 
-![right mouse click](icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
+![right mouse click](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
 
 ![select menu](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/select.png)
 

@@ -6,9 +6,9 @@ The drawing dialogue, which is opened from '**...**' in a [Texture Node](07_text
 
 ---
 
-![scroll](icons/scroll.png) &nbsp;&nbsp;&nbsp;Scrolling with the mouse window in the viewport will zoom the texture in/out.
+![scroll](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/scroll.png) &nbsp;&nbsp;&nbsp;Scrolling with the mouse window in the viewport will zoom the texture in/out.
 
-![click drag](icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging in the viewport will draw the selected stencil with the selected options.
+![click drag](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/icons/left_click_drag.png) &nbsp;&nbsp;&nbsp;Left clicking and dragging in the viewport will draw the selected stencil with the selected options.
 
 ---
 
