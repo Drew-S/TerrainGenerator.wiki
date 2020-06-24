@@ -1,6 +1,6 @@
 ##### Normalize Node
 
-![normalize](images/normalize.png)
+![normalize](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/normalize.png)
 
 Normalizes the vectors provided in the input.
 

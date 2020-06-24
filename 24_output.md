@@ -1,6 +1,6 @@
 #### Output Node
 
-![output](images/output.png)
+![output](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/output.png)
 
 The output node takes in a height map and generates its corresponding normal map, this node if active will update the preview window. The results that this node creates will be the rendered result.
 

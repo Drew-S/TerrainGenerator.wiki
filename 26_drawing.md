@@ -1,6 +1,6 @@
 # Drawing Dialogue
 
-![drawing](images/drawing-info.png)
+![drawing](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/drawing-info.png)
 
 The drawing dialogue, which is opened from '**...**' in a [Texture Node](07_texture.md), is used to draw basic images onto an existing texture. If the texture is created it is a blank white texture.
 

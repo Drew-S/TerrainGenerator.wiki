@@ -1,6 +1,6 @@
 ### Dataflow Panel
 
-![dataflow](images/application-dataflow-mask.png)
+![dataflow](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/application-dataflow-mask.png)
 
 The dataflow editor is where the work is done. This is where nodes are created, edited, attached, and the generation is accomplished.
 
@@ -12,13 +12,13 @@ The dataflow editor is where the work is done. This is where nodes are created, 
 
 ![right mouse click](icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
 
-![select menu](images/select.png)
+![select menu](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/select.png)
 
 ---
 
 #### Nodes### Dataflow Panel
 
-![dataflow](images/application-dataflow-mask.png)
+![dataflow](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/application-dataflow-mask.png)
 
 The dataflow editor is where the work is done. This is where nodes are created, edited, attached, and the generation is accomplished.
 
@@ -30,7 +30,7 @@ The dataflow editor is where the work is done. This is where nodes are created, 
 
 ![right mouse click](icons/right_click.png) &nbsp;&nbsp;&nbsp;Right click in the empty part of the panel to open up a menu to add nodes with:
 
-![select menu](images/select.png)
+![select menu](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/select.png)
 
 ---
 

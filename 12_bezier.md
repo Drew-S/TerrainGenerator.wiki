@@ -1,6 +1,6 @@
 ##### Slope and Curve Node
 
-![bezier](images/bezier.png)
+![bezier](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/bezier.png)
 
 The slope and curve node converts an input value to a new output value following the formula of y = f(x), where f(x) is defined by the curve. To edit the curve simply click and drag the control points to adjust the curve. Double clicking on the curve will split the curve to add more detail. Control click a control point will snap it to an end point (does not do anything to an end point). Pressing x while hovering over a curve will delete the curve (1 curve will always remain).
 

@@ -1,6 +1,6 @@
 # Save Dialogue
 
-![save](images/save-info.png)
+![save](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/save-info.png)
 
 The save dialogue is used to select an output for the project to be saved to.
 

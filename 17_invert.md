@@ -1,6 +1,6 @@
 ##### Invert Node
 
-![invert](images/invert.png)
+![invert](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/invert.png)
 
 Inverts an input [mono](28_types.md) map by applying the function 1 - *p* for each pixel *p*.
 

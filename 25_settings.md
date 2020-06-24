@@ -1,6 +1,6 @@
 ## Settings Panel
 
-![settings](images/application-settings.png)
+![settings](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/application-settings.png)
 
 The **settings** panel houses several project level options. These options are saved on a per project basis and determine the preview image resolution, the resulting output rendering resolution, and the number of vertices seen in the mesh inside the [preview panel](02_preview.md).
 

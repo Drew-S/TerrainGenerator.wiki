@@ -1,6 +1,6 @@
 ##### Vector To Intensity Map Node
 
-![vectorintensity](images/vectorintensity.png)
+![vectorintensity](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/vectorintensity.png)
 
 Converts an input [rgba](28_types.md) map to a [mono](28_types.md) map using a selected method of channel selection.
 

@@ -1,6 +1,6 @@
 ##### Constant Vector Node
 
-![constant Vector](images/constantvector.png)
+![constant Vector](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/constantvector.png)
 
 The constant vector node provides an output for an [rgba](28_types.md) constant vector that can be used in other nodes.
 

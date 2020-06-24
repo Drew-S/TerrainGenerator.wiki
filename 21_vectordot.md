@@ -1,6 +1,6 @@
 ##### Vector Dot Product Node
 
-![vector dot](images/vectordot.png)
+![vector dot](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/vectordot.png)
 
 The vector dot product node applies the vector dot product on two input [rgba](28_types.md) maps produces a [mono](28_types.md) output.
 

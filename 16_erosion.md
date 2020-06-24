@@ -1,6 +1,6 @@
 ##### Erosion Simulation Node
 
-![erosion](images/erosion.png)
+![erosion](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/erosion.png)
 
 The erosion simulation node applies hydraulic erosion simulation by simulating raindrop particles acting on the terrain. The input is manipulated through a variety of parameters that have plenty of effects on the terrain.
 

@@ -1,6 +1,6 @@
 ##### Smooth Node
 
-![smooth](images/smooth.png)
+![smooth](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/smooth.png)
 
 The smoothing node applies a simple smoothing kernel to blur the map.
 

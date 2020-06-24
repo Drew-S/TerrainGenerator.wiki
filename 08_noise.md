@@ -1,6 +1,6 @@
 ##### Simplex Noise Node
 
-![noise](images/noise.png)
+![noise](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/noise.png)
 
 The simplex noise node generates a noise texture with smooth varying results.
 

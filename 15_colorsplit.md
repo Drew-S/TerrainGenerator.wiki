@@ -1,6 +1,6 @@
 ##### Colour Split Node
 
-![color split](images/colorsplit.png)
+![color split](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/colorsplit.png)
 
 The colour split node takes in a single [rgba](28_types.md) map and splits each of the channel out into its own [mono](28_types.md) channel.
 

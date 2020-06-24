@@ -1,6 +1,6 @@
 ##### Texture Node
 
-![texture](images/texture.png)
+![texture](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/texture.png)
 
 The texture node will be an input for loaded textures. Textures can be loaded from existing files in the system to a new created blank image.
 

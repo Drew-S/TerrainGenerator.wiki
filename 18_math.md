@@ -1,6 +1,6 @@
 ##### Math Node
 
-![math](images/math.png)
+![math](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/math.png)
 
 The math node applies a variety of mathematical operations on the two input [mono](28_types.md) maps producing a single output map.
 

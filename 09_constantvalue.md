@@ -1,6 +1,6 @@
 ##### Constant Value Node
 
-![constant Value](images/constantvalue.png)
+![constant Value](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/constantvalue.png)
 
 The constant value node provides an output for a single constant value that can be used in other nodes.
 

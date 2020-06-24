@@ -1,6 +1,6 @@
 ## The Preview Panel
 
-![preview](images/application-preview.png)
+![preview](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/application-preview.png)
 
 The preview panel is made up of several information displays and widgets that can be interacted with to alter the preview window.
 

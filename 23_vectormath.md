@@ -1,6 +1,6 @@
 ##### Vector Math Node
 
-![vector math](images/vectormath.png)
+![vector math](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/vectormath.png)
 
 Used to apply element-wise vector map operations on two [rgba](28_types.md) maps.
 

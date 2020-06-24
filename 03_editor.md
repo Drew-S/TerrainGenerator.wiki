@@ -1,6 +1,6 @@
 ## Editor Panel
 
-![editor](images/application-nodeeditor.png)
+![editor](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/application-nodeeditor.png)
 
 The nodeeditor is made up of two panels, the [properties](04_properties.md) panel and the [dataflow](05_dataflow.md) panel. This panel is used to design the system that generates the terrain. Adding, attaching, and running nodes to generate the terrain. The connection between nodes is done through one of two types of data [mono](28_types.md) or [rgba](28_types.md).
 

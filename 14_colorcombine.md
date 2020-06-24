@@ -1,6 +1,6 @@
 ##### Colour Combine Node
 
-![color combine](images/colorcombine.png)
+![color combine](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/colorcombine.png)
 
 The colour combine node takes in individual channels and outputs a single rgba map. If an input is not specified the channel is provided with the input. This node is opposite the to [colour split](colorsplit.md) node.
 

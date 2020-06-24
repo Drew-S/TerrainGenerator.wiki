@@ -1,6 +1,6 @@
 ##### Clamp Node
 
-![clamp](images/clamp.png)
+![clamp](https://github.com/Drew-S/TerrainGenerator/blob/master/docs/help/images/clamp.png)
 
 The clamp node clamps the input node between two values, a minimum and maximum. The min and max can be overwritten with inputs which take the min and max at the corresponding pixels. The mode drop down has the option for *Clamp* which will truncate values beyond the min and max to the min and max, or *Sigmoid* which clamps the value using a smooth function to the min and max.
 
